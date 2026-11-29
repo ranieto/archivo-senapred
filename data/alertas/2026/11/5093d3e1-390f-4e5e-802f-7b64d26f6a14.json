@@ -1,0 +1,20 @@
+{
+	"id": "5093d3e1-390f-4e5e-802f-7b64d26f6a14",
+	"type": "Alerta",
+	"titulo": "Se declara Alerta Amarilla para las comunas de Los Andes y San Esteban por crecida",
+	"fechaHora": "2026-11-29T00:13:00.000-03:00",
+	"createdAt": "2026-11-29T03:20:47.755Z",
+	"updatedAt": "2026-11-29T03:20:47.755Z",
+	"urlAccess": "se-declara-alerta-amarilla-para-las-comunas-de-los-andes-y-san-esteban-por-crecida-2026-11-29-00-20-25",
+	"parentId": "parent",
+	"isPrincipal": true,
+	"isActive": true,
+	"isDeleted": false,
+	"regionesIds": [
+		"3cf5f041-d4d2-498f-89b9-47162ff73d87"
+	],
+	"metaData": "{\"provincias\":\"\",\"codigoAlertaEvento\":\"a\",\"comunas\":\"\",\"regiones\":\"Región de Valparaíso\",\"nombreVariable\":\"Inundaciones - Anegamientos\",\"nombreImg\":\"inundaciones.png\"}",
+	"contenido": "<p><span style=\"color: black\">De acuerdo con los antecedentes proporcionados por la Dirección General de Aguas (DGA), la estación fluviométrica </span><strong><em>Río Aconcagua en Chacabuquito</em></strong><span style=\"color: black\"> registró a las 23:00 horas de ayer, un caudal de 180,95 m³/s y un nivel de 2,45 m, superando los </span><strong>umbrales amarillos</strong><span style=\"color: black\"> referenciales de la estación, correspondientes a 150,70 m³/s y 2,25 m, respectivamente.</span></p><p style=\"text-align:justify\"><span style=\"color:black\">En consideración a estos antecedentes la Dirección Regional del SENAPRED Valparaíso <strong>declara Alerta Amarilla para las comunas de Los Andes y San Esteban por crecida</strong>, vigente a contar de hoy y hasta que las condiciones así lo ameriten. </span></p><p style=\"text-align:justify\"><span style=\"color:black\">Con la declaración de esta Alerta Amarilla, se alistarán escalonadamente los recursos necesarios para intervenir de acuerdo con la evolución del evento, con el objeto de evitar que éste crezca en extensión y severidad, minimizando los efectos negativos en las personas, sus bienes y el medio ambiente.</span></p><p style=\"text-align:justify\"><span style=\"color:black\">Cabe mencionar que se mantiene Alerta Temprana Preventiva para la Provincia de San Felipe y las comunas de Quillota, Limache, Concón y Quintero por crecida.</span></p>",
+	"tipoAlertaId": "00c5c83a-4e44-4f7e-b589-bdb0b0ddde88",
+	"variableRiesgoAlertasId": "997a6e42-4420-4e43-8dc5-ca7e4adc9257"
+}
