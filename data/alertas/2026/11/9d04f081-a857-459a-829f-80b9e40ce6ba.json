@@ -1,0 +1,20 @@
+{
+	"id": "9d04f081-a857-459a-829f-80b9e40ce6ba",
+	"type": "Alerta",
+	"titulo": "Se modifica Alerta Amarilla para las comunas de Los Andes, San Esteban y Panquehue por crecida",
+	"fechaHora": "2026-11-30T02:07:04.044-03:00",
+	"createdAt": "2026-11-30T05:12:32.624Z",
+	"updatedAt": "2026-11-30T05:12:32.624Z",
+	"urlAccess": "se-declara-alerta-amarilla-para-las-comunas-de-los-andes-y-san-esteban-por-crecida-2026-11-29-00-20-25",
+	"parentId": "parent",
+	"isPrincipal": true,
+	"isActive": true,
+	"isDeleted": false,
+	"regionesIds": [
+		"3cf5f041-d4d2-498f-89b9-47162ff73d87"
+	],
+	"metaData": "{\"provincias\":\"\",\"codigoAlertaEvento\":\"a\",\"comunas\":\"\",\"regiones\":\"Región de Valparaíso\",\"nombreVariable\":\"Inundaciones - Anegamientos\",\"nombreImg\":\"inundaciones.png\"}",
+	"contenido": "<p style=\"text-align:justify\"><span style=\"font-size:15px;color:black\">De acuerdo con los <strong>antecedentes proporcionados por la Dirección General de Aguas (DGA),</strong> la estación fluviométrica <strong><em>Río Aconcagua en Chacabuquito</em></strong> registró a las 23:00 horas de ayer 29 de noviembre, un nivel de 2,61 metros y un caudal de 206,54 m³/s, superando los umbrales rojos referenciales de la estación.</span></p><p style=\"text-align: justify\"><span style=\"font-size:15px;color:black\"><br></span></p><p style=\"text-align:justify\"></p><p style=\"text-align:justify\"><span style=\"font-size:15px;color:black\">Asimismo, la estación <strong><em>Río Aconcagua en San Felipe 2</em></strong> presenta un incremento de caudal durante la jornada, alcanzando 142,64 m³/s a las 00:00 horas de hoy 30 de noviembre, superando su umbral azul. Por su parte, la estación <strong><em>Río Putaendo en Resguardo Los Patos</em></strong> registra, a la misma hora, un nivel de 1,29 metros y un caudal de 86,24 m³/s, superando sus respectivos umbrales rojos.</span></p><p style=\"text-align: justify\"><span style=\"font-size:15px;color:black\"><br></span></p><p style=\"text-align:justify\"></p><p style=\"text-align:justify\"><span style=\"font-size:15px;color:black\">En consideración a estos antecedentes la Dirección Regional del SENAPRED Valparaíso <strong>modifica la cobertura de la Alerta Amarilla para las comunas de Los Andes, San Esteban y Panquehue por crecida</strong>, que se encuentra vigente desde el 28 de noviembre y hasta que las condiciones así lo ameriten.</span></p><p style=\"text-align: justify\"><span style=\"font-size:15px;color:black\"><br></span></p><p style=\"text-align:justify\"></p><p style=\"text-align:justify\"><span style=\"font-size:15px;color:black\">Con la modificación de esta Alerta Amarilla, se mantendrán alistados escalonadamente los recursos necesarios para intervenir de acuerdo con la evolución del evento, con el objeto de evitar que éste crezca en extensión y severidad, minimizando los efectos negativos en las personas, sus bienes y el medio ambiente.</span></p><p style=\"text-align: justify\"><span style=\"font-size:15px;color:black\"><br></span></p><p style=\"text-align:justify\"><span style=\"font-size:15px;color:black\">Cabe mencionar, que se mantiene Alerta Roja por desborde para la comuna de Putaendo y Alerta Temprana Preventiva para la Provincia de San Felipe y las comunas de Quillota, Limache, Concón y Quintero por crecida.</span></p>",
+	"tipoAlertaId": "00c5c83a-4e44-4f7e-b589-bdb0b0ddde88",
+	"variableRiesgoAlertasId": "997a6e42-4420-4e43-8dc5-ca7e4adc9257"
+}
