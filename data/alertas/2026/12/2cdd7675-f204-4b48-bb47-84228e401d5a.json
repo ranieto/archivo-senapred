@@ -1,0 +1,20 @@
+{
+	"id": "2cdd7675-f204-4b48-bb47-84228e401d5a",
+	"type": "Alerta",
+	"titulo": "Se declara Alerta Roja para la comuna de Queilén por incendio forestal",
+	"fechaHora": "2026-12-01T19:00:07.077-03:00",
+	"createdAt": "2026-12-01T22:02:04.135Z",
+	"updatedAt": "2026-12-01T22:02:04.135Z",
+	"urlAccess": "se-declara-alerta-roja-para-la-comuna-de-queilen-por-incendio-forestal-2026-12-01-19-01-37",
+	"parentId": "parent",
+	"isPrincipal": true,
+	"isActive": true,
+	"isDeleted": false,
+	"regionesIds": [
+		"8454616e-260e-4b22-8c32-ec6f8ca3f8ef"
+	],
+	"metaData": "{\"provincias\":\"\",\"codigoAlertaEvento\":\"r\",\"comunas\":\"\",\"regiones\":\"Región de los Lagos\",\"nombreVariable\":\"Incendio Forestal\",\"nombreImg\":\"incendioforestal.png\"}",
+	"contenido": "<p><span style=\"color: black;font-size: 14px\"><strong>De acuerdo con la información&nbsp;técnica proporcionada por Conaf</strong>, respecto al incendio forestal en la comuna de Queilén se informa el siguiente detalle:</span></p><table><tbody><tr><td><p><a name=\"_Hlk182357831\"><span style=\"font-size: 14px\">Nombre   del incendio</span></a></p></td><td><p><span style=\"font-size: 14px\">Chomio</span></p></td></tr><tr><td><p><span style=\"font-size: 14px\">Superficie</span></p></td><td><p><span style=\"font-size: 14px\">0.01   (ha)</span></p></td></tr><tr><td><p><span style=\"font-size: 14px\">Recursos</span></p></td><td><p><span style=\"font-size: 14px\">Bomberos de Queilén; brigada de CONAF.</span></p></td></tr><tr><td><p><span style=\"font-size: 14px\">Observaciones</span></p></td><td><p><span style=\"font-size: 14px\">Incendio se encuentra cercano a sectores   poblados.</span></p></td></tr></tbody></table><p></p><p><span style=\"font-size: 14px\"><br></span></p><p><span style=\"font-size: 14px\">En consideración a estos antecedentes y en base a la información técnica proporcionada por CONAF, la Dirección Regional de SENAPRED declara Alerta Roja para la comuna de Queilén por incendio forestal, vigente desde hoy y hasta que las condiciones del incendio así lo ameriten.</span></p><p><span style=\"font-size: 14px\"><br></span></p><p><span style=\"font-size: 14px\">Con esta declaración de Alerta Roja, se movilizarán todos los recursos necesarios y disponibles, en apoyo adicional a lo ya desplegado por CONAF, Bomberos y el Sistema Nacional de Prevención y Respuesta ante Desastres (SINAPRED) de esta forma, se actuará para controlar la situación, dada la extensión y severidad del evento.</span></p>",
+	"tipoAlertaId": "78e12f4b-a976-4f7c-a8cc-cd9aa3838bcd",
+	"variableRiesgoAlertasId": "e0ef25c6-70ce-4442-975d-4cdc4b18be8d"
+}
