@@ -1,0 +1,20 @@
+{
+	"id": "b4eeb6fa-8762-4c3a-8b5a-bf1cef1856fb",
+	"type": "Alerta",
+	"titulo": "Monitoreo Alerta Amarilla para las comunas de Los Andes, San Esteban, Panquehue, Concón, Quintero, Limache y Quillota  por crecida",
+	"fechaHora": "2026-12-01T11:08:44.4444-03:00",
+	"createdAt": "2026-12-01T14:11:24.116Z",
+	"updatedAt": "2026-12-01T14:11:24.116Z",
+	"urlAccess": "se-declara-alerta-amarilla-para-las-comunas-de-los-andes-y-san-esteban-por-crecida-2026-11-29-00-20-25",
+	"parentId": "parent",
+	"isPrincipal": true,
+	"isActive": true,
+	"isDeleted": false,
+	"regionesIds": [
+		"3cf5f041-d4d2-498f-89b9-47162ff73d87"
+	],
+	"metaData": "{\"provincias\":\"\",\"codigoAlertaEvento\":\"a\",\"comunas\":\"\",\"regiones\":\"Región de Valparaíso\",\"nombreVariable\":\"Inundaciones - Anegamientos\",\"nombreImg\":\"inundaciones.png\"}",
+	"contenido": "<p><span style=\"color: black;font-size: 14px\"><strong>De acuerdo con los antecedentes proporcionados por la Dirección General de Aguas (DGA)</strong>, entre el 30 de noviembre y el 1 de diciembre se registraron variaciones de caudal en distintas estaciones de monitoreo de la cuenca del río Aconcagua, manteniendo umbral amarillo para la estación Río Aconcagua, sector Puente Colmo, y en umbral azul las estaciones de monitoreo del río Aconcagua ubicadas en los sectores de Río Blanco, San Felipe y Romeral.</span></p><p><span style=\"color: black;font-size: 14px\"><br></span></p><p style=\"text-align:justify\"><span style=\"color: black;font-size: 14px\">Adicionalmente, en la comuna de Panquehue se registró el arrastre de 2 viviendas y 1 bus habilitado como vivienda, estas estructuras se encontraban emplazadas irregularmente en la ribera del río Aconcagua, siendo sus ocupantes evacuados durante la semana anterior.</span></p><p style=\"text-align: justify\"><span style=\"color: black;font-size: 14px\"><br></span></p><p style=\"text-align:justify\"><span style=\"color: black;font-size: 14px\">Por otra parte, en el Camino del Real en el sector Boco, se registró el arrastre de un contenedor de 40 pies, el cual no mantenía elementos almacenados en su interior y fue desplazado aproximadamente 700 metros aguas abajo producto del incremento del caudal. Además, el río Aconcagua mantiene una condición de amenaza para 1 galpón y 1 vivienda, por lo que se realizó la evacuación preventiva de 2 adultos mayores que habitaban la vivienda, quienes fueron trasladados a casas de familiares.</span></p><p style=\"text-align: justify\"><span style=\"color: black;font-size: 14px\"><br></span></p><p style=\"text-align:justify\"><span style=\"color: black;font-size: 14px\">En consideración a estos antecedentes, la Dirección Regional de SENAPRED Valparaíso mantiene la Alerta Amarilla por crecida para las comunas de Los Andes, San Esteban, Panquehue, Concón, Quintero, Limache y Quillota, que se encuentra vigente desde el 28 de noviembre y hasta que las condiciones así lo ameriten.</span></p><p style=\"text-align: justify\"><span style=\"color: black;font-size: 14px\"><br></span></p><p style=\"text-align:justify\"><span style=\"color: black;font-size: 14px\">Con esta Alerta Amarilla, se mantendrán alistados escalonadamente los recursos necesarios para intervenir de acuerdo con la evolución del evento, con el objeto de evitar que éste crezca en extensión y severidad, minimizando los efectos negativos en las personas, sus bienes y el medio ambiente.</span></p>",
+	"tipoAlertaId": "00c5c83a-4e44-4f7e-b589-bdb0b0ddde88",
+	"variableRiesgoAlertasId": "997a6e42-4420-4e43-8dc5-ca7e4adc9257"
+}
