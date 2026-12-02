@@ -1,0 +1,20 @@
+{
+	"id": "7f3698b9-93a0-4eea-82a4-9e74cd3bee4e",
+	"type": "Alerta",
+	"titulo": "Se declara Alerta Temprana Preventiva para la Región del Biobío por amenaza de incendios forestales",
+	"fechaHora": "2026-12-02T10:20:00.000-03:00",
+	"createdAt": "2026-12-02T14:00:40.995Z",
+	"updatedAt": "2026-12-02T14:00:40.995Z",
+	"urlAccess": "se-declara-alerta-temprana-preventiva-para-la-region-del-biobio-por-amenaza-de-incendios-forestales-2026-12-02-11-00-17",
+	"parentId": "parent",
+	"isPrincipal": true,
+	"isActive": true,
+	"isDeleted": false,
+	"regionesIds": [
+		"b979c493-82fd-4a50-9300-6de753b87b7b"
+	],
+	"metaData": "{\"provincias\":\"\",\"codigoAlertaEvento\":\"v\",\"comunas\":\"\",\"regiones\":\"Región del Biobío\",\"nombreVariable\":\"Incendio Forestal\",\"nombreImg\":\"incendioforestal.png\"}",
+	"contenido": "<p><span style=\"font-size: 14px;color: rgb(0, 0, 0)\"><strong>De acuerdo con lo informado por la Dirección Regional de CONAF</strong>, a través de su Alerta Técnica, emitida esta jornada, la cual indica que la región del Biobío se mantendrá con alta probabilidad de generación y propagación de incendios forestales.</span></p><p><span style=\"font-size: 14px;color: rgb(0, 0, 0)\"><br></span></p><p><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">A su vez, en consideración al Aviso Meteorológico A636-9/2026 emitido por la Dirección Meteorológica de Chile, se pronostica un evento de altas temperaturas que afectará a la Región del Biobío durante el miércoles 2 de diciembre, extendiéndose durante el jueves 3 de diciembre a las zonas de valle y cordillera de los Andes. Adicionalmente, el Aviso Meteorológico DMC A655/2026 prevé viento normal a moderado de componente Este (Viento puelche) en sectores precordilleranos y cordilleranos de la región, con velocidades de 60 km/h y ráfagas de hasta 70 km/h.</span></p><p><span style=\"font-size: 14px;color: rgb(0, 0, 0)\"><br></span></p><p><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">En consideración a estos antecedentes y en base a la información técnica proporcionada por CONAF, en coordinación con la Delegación Presidencial Regional de Biobío, la Dirección Regional de SENAPRED declara Alerta Temprana Preventiva Regional, por amenaza de incendios forestales, vigente a contar de hoy y hasta que las condiciones así lo ameriten.</span></p>",
+	"tipoAlertaId": "a2c18198-064d-47eb-8cfb-87dc64a974c0",
+	"variableRiesgoAlertasId": "4bc9500f-5555-4d6a-8ce2-3eaa7382b22a"
+}
