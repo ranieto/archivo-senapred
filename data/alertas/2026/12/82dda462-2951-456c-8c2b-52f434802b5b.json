@@ -1,0 +1,20 @@
+{
+	"id": "82dda462-2951-456c-8c2b-52f434802b5b",
+	"type": "Alerta",
+	"titulo": " Se cancela Alerta Temprana Preventiva para la Región de Biobío, por amenaza de incendios forestales",
+	"fechaHora": "2026-12-04T10:15:00.000-03:00",
+	"createdAt": "2026-12-04T14:04:48.961Z",
+	"updatedAt": "2026-12-04T14:04:58.779Z",
+	"urlAccess": "se-declara-alerta-temprana-preventiva-para-la-region-del-biobio-por-amenaza-de-incendios-forestales-2026-12-02-11-00-17",
+	"parentId": "parent",
+	"isPrincipal": true,
+	"isActive": false,
+	"isDeleted": false,
+	"regionesIds": [
+		"b979c493-82fd-4a50-9300-6de753b87b7b"
+	],
+	"metaData": "{\"provincias\":\"\",\"codigoAlertaEvento\":\"v\",\"comunas\":\"\",\"regiones\":\"Región del Biobío\",\"nombreVariable\":\"Incendio Forestal\",\"nombreImg\":\"incendioforestal.png\"}",
+	"contenido": "<p style=\"text-align:justify\"><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">De acuerdo con la <strong>información proporcionada por la Corporación Nacional Forestal (CONAF),</strong> mediante la desactivación de su alerta técnica y conforme al análisis técnico de las condiciones previstas para los próximos días, se informa el término de las variables meteorológicas de riesgo que dieron origen a su declaración.</span></p><p style=\"text-align: justify\"><span style=\"font-size: 14px;color: rgb(0, 0, 0)\"><br></span></p><p style=\"text-align:justify\"><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">Por otra parte, la Dirección Meteorológica de Chile (DMC), mediante la cancelación de los avisos&nbsp;</span><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">meteorológicos A636-111/2026, asociado a la ocurrencia de altas temperaturas, y A655/2026, que preveía viento de componente este, de intensidad normal a moderada (viento puelche), informa una disminución de los rangos de temperatura y velocidad del viento para los próximos días en la Región del Biobío.</span></p><p style=\"text-align: justify\"><span style=\"font-size: 14px;color: rgb(0, 0, 0)\"><br></span></p><p style=\"text-align:justify\"><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">En consideración a estos antecedentes y en base a la información técnica proporcionada por CONAF, en coordinación con la delegación Presidencial Regional de Biobío, la Dirección Regional de SENAPRED <strong>cancela la Alerta Temprana Preventiva</strong> para la Región de Biobío, por amenaza de incendios forestales, que se mantuvo vigente desde el 02 de diciembre de 2026.</span></p>",
+	"tipoAlertaId": "a2c18198-064d-47eb-8cfb-87dc64a974c0",
+	"variableRiesgoAlertasId": "4bc9500f-5555-4d6a-8ce2-3eaa7382b22a"
+}
