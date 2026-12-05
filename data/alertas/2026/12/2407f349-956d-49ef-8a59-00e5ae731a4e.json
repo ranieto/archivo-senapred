@@ -1,0 +1,20 @@
+{
+	"id": "2407f349-956d-49ef-8a59-00e5ae731a4e",
+	"type": "Alerta",
+	"titulo": "Monitoreo Alerta Roja para la comuna de Alto del Carmen, por incendio forestal",
+	"fechaHora": "2026-12-04T20:50:00.000-03:00",
+	"createdAt": "2026-12-05T00:07:05.334Z",
+	"updatedAt": "2026-12-05T00:07:05.334Z",
+	"urlAccess": "se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-incendio-forestal-2026-12-04-19-00-56",
+	"parentId": "parent",
+	"isPrincipal": true,
+	"isActive": true,
+	"isDeleted": false,
+	"regionesIds": [
+		"210d21f3-aa90-4395-8244-00a0032d6125"
+	],
+	"metaData": "{\"provincias\":\"\",\"codigoAlertaEvento\":\"r\",\"comunas\":\"\",\"regiones\":\"Región de Atacama\",\"nombreVariable\":\"Incendio Forestal\",\"nombreImg\":\"incendioforestal.png\"}",
+	"contenido": "<p><span style=\"font-size: 14px\"><strong><span style=\"color: rgb(0, 0, 0)\">De acuerdo con la información&nbsp;técnica proporcionada por Conaf</span></strong><span style=\"color: rgb(0, 0, 0)\">, respecto al incendio forestal en la comuna de Alto del Carmen se informa el siguiente detalle:</span></span></p><table><tbody><tr><td><p style=\"text-align:justify\"><a name=\"_Hlk182357831\"><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">Nombre del incendio</span></a></p></td><td><p style=\"text-align:justify\"><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">Crucecita Alta</span></p></td></tr><tr><td><p style=\"text-align:justify\"><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">Superficie</span></p></td><td><p style=\"text-align:justify\"><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">11,2</span></p></td></tr><tr><td><p style=\"text-align:justify\"><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">Estado</span></p></td><td><p style=\"text-align:justify\"><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">En combate</span></p></td></tr><tr><td><p style=\"text-align:justify\"><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">Observaciones</span></p></td><td><p style=\"text-align:justify\"><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">Incendio cercano a sectores habitados</span></p></td></tr><tr><td><p style=\"text-align:justify\"><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">Recursos</span></p></td><td><p style=\"text-align:justify\"><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">Bomberos de Alto del Carmen; 2 brigadas de Conaf; Carabineros y 1   camión aljibe de bomberos.</span></p></td></tr></tbody></table><p style=\"text-align:justify\"><span style=\"font-size: 14px;color: rgb(0, 0, 0)\"><br></span></p><p style=\"text-align:justify\"><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">En consideración a este antecedente y en base a la información técnica proporcionada por CONAF, la Dirección Regional de SENAPRED mantiene la Alerta Roja para la comuna de Alto del Carmen, por incendio forestal, que se encuentra vigente desde el 04 de diciembre de 2026.</span></p>",
+	"tipoAlertaId": "78e12f4b-a976-4f7c-a8cc-cd9aa3838bcd",
+	"variableRiesgoAlertasId": "e0ef25c6-70ce-4442-975d-4cdc4b18be8d"
+}
