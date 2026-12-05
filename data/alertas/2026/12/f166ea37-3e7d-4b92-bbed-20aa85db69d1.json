@@ -1,0 +1,20 @@
+{
+	"id": "f166ea37-3e7d-4b92-bbed-20aa85db69d1",
+	"type": "Alerta",
+	"titulo": "Se cancela Alerta Amarilla para la Región de La Araucanía por calor intenso",
+	"fechaHora": "2026-12-04T21:15:36.3636-03:00",
+	"createdAt": "2026-12-05T00:16:47.579Z",
+	"updatedAt": "2026-12-05T00:17:50.855Z",
+	"urlAccess": "se-declara-alerta-amarilla-para-la-region-de-la-araucania-por-calor-intenso-2026-12-02-17-24-35",
+	"parentId": "parent",
+	"isPrincipal": true,
+	"isActive": false,
+	"isDeleted": false,
+	"regionesIds": [
+		"518eb55b-13b5-4d60-a08b-f8f815a1629b"
+	],
+	"metaData": "{\"provincias\":\"\",\"codigoAlertaEvento\":\"a\",\"comunas\":\"\",\"regiones\":\"Región de la Araucanía\",\"nombreVariable\":\"Ola Calor - Altas temperaturas\",\"nombreImg\":\"olacalor.png\"}",
+	"contenido": "<p><span style=\"color: rgb(0, 0, 0);font-size: 14px\">De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se ha cancelado el siguiente alertamiento meteorológico para la Región de La Araucanía:</span></p><table><tbody><tr><td><p style=\"text-align:center\"><span style=\"font-size: 14px;color: rgb(0, 0, 0)\"><strong><span style=\"color: black\">Alertamiento</span></strong></span></p></td><td><p style=\"text-align:center\"><span style=\"font-size: 14px;color: rgb(0, 0, 0)\"><strong><span style=\"color: black\">Pronóstico</span></strong></span></p></td></tr><tr><td><p style=\"text-align:center\"><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">Alerta AA206-1</span></p></td><td><p style=\"text-align:justify\"><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">Evento de   altas temperaturas extremas en zonas valle y precordillera.</span></p></td></tr></tbody></table><p><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">En consideración a este antecedente, la Dirección Regional del SENAPRED La Araucanía c<strong>ancela Alerta Amarilla Regional por calor intenso</strong>, que se mantuvo vigentes desde el 02 de diciembre del 2026.</span></p>",
+	"tipoAlertaId": "00c5c83a-4e44-4f7e-b589-bdb0b0ddde88",
+	"variableRiesgoAlertasId": "671066e6-3871-4473-900b-210fc3127e00"
+}
