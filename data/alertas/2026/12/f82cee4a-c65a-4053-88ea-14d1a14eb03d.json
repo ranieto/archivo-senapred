@@ -1,0 +1,20 @@
+{
+	"id": "f82cee4a-c65a-4053-88ea-14d1a14eb03d",
+	"type": "Alerta",
+	"titulo": " Monitoreo Alerta Amarilla para la comuna de Alto del Carmen por incendio forestal",
+	"fechaHora": "2026-12-05T15:51:00.000-03:00",
+	"createdAt": "2026-12-05T18:55:46.768Z",
+	"updatedAt": "2026-12-05T18:55:46.768Z",
+	"urlAccess": "se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-incendio-forestal-2026-12-04-19-00-56",
+	"parentId": "parent",
+	"isPrincipal": true,
+	"isActive": true,
+	"isDeleted": false,
+	"regionesIds": [
+		"210d21f3-aa90-4395-8244-00a0032d6125"
+	],
+	"metaData": "{\"provincias\":\"\",\"codigoAlertaEvento\":\"a\",\"comunas\":\"\",\"regiones\":\"Región de Atacama\",\"nombreVariable\":\"Incendio Forestal\",\"nombreImg\":\"incendioforestal.png\"}",
+	"contenido": "<p style=\"text-align:justify\"><span style=\"font-size:15px;color:black\">De acuerdo con la <strong>información&nbsp;técnica proporcionada por Conaf</strong>, respecto al incendio forestal en la comuna de Alto del Carmen se informa el siguiente detalle:</span></p><p style=\"text-align: justify\"><span style=\"font-size:15px;color:black\"><br></span></p><table><tbody><tr><td><p><a name=\"_Hlk182357831\"><span style=\"font-size:15px;color:black\">Nombre del   incendio</span></a></p></td><td><p><span style=\"font-size:15px;color:black\">Crucecita Alta</span></p></td></tr><tr><td><p><span style=\"font-size:15px;color:black\">Superficie</span></p></td><td><p><span style=\"font-size:15px;color:black\">14.7</span></p></td></tr><tr><td><p><span style=\"font-size:15px;color:black\">Estado</span></p></td><td><p><span style=\"font-size:15px;color:black\">En combate</span></p></td></tr><tr><td><p><span style=\"font-size:15px;color:black\">Observaciones</span></p></td><td><p><span style=\"font-size:15px;color:black\">El incendio se desarrolla cercano a sectores   habitados, con propagación significativa y potencial crecimiento.</span></p></td></tr><tr><td><p><span style=\"font-size:15px;color:black\">Afectación</span></p></td><td><p><span style=\"font-size:15px;color:black\">1 bodega particular destruida y 1 vivienda con daño   menor.</span></p></td></tr></tbody></table><p style=\"text-align:justify\"><br></p><p style=\"text-align:justify\"><span style=\"font-size:15px;color:black\">En consideración a este antecedente y en base a la información técnica proporcionada por CONAF, en coordinación con la Delegación Presidencial Regional de Atacama, la Dirección Regional de SENAPRED mantiene la <strong>Alerta Amarilla para la Comuna de Alto del Carmen</strong>, por incendio forestal, que se encuentra vigente desde el 05 de diciembre de 2026.</span></p>",
+	"tipoAlertaId": "00c5c83a-4e44-4f7e-b589-bdb0b0ddde88",
+	"variableRiesgoAlertasId": "f74aa68d-6166-4d6d-a71a-4c43aad94005"
+}
