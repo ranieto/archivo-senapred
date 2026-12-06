@@ -1,0 +1,20 @@
+{
+	"id": "2f33f657-2e3e-4c2f-affa-1febccf68f81",
+	"type": "Alerta",
+	"titulo": "Monitoreo Alerta Roja para la comuna de Paine por incendio forestal",
+	"fechaHora": "2026-12-05T20:59:39.3939-03:00",
+	"createdAt": "2026-12-06T00:10:12.257Z",
+	"updatedAt": "2026-12-06T00:10:12.257Z",
+	"urlAccess": "se-declara-alerta-roja-para-la-comuna-de-paine-por-incendio-forestal-2026-12-05-16-19-38",
+	"parentId": "parent",
+	"isPrincipal": true,
+	"isActive": true,
+	"isDeleted": false,
+	"regionesIds": [
+		"774548fb-027b-45f3-b284-0b809b199385"
+	],
+	"metaData": "{\"provincias\":\"\",\"codigoAlertaEvento\":\"r\",\"comunas\":\"\",\"regiones\":\"Región Metropolitana de Santiago\",\"nombreVariable\":\"Incendio Forestal\",\"nombreImg\":\"incendioforestal.png\"}",
+	"contenido": "<p><span style=\"color: rgb(0, 0, 0);font-size: 14px\"><strong>De acuerdo con la información&nbsp;técnica proporcionada por Conaf</strong>, respecto al incendio forestal en la comuna de Paine, se informa el siguiente detalle:</span></p><table><tbody><tr><td><p><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">Nombre del incendio</span></p></td><td><p><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">Lomas del Águila</span></p></td></tr><tr><td><p><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">Superficie</span></p></td><td><p><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">8 ha</span></p></td></tr><tr><td><p><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">Estado</span></p></td><td><p><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">En combate</span></p></td></tr><tr><td><p><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">Observaciones</span></p></td><td><p><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">El incendio se desarrolla cercano a sectores   habitados.</span></p></td></tr><tr><td><p><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">Recursos </span></p></td><td><p><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">Bomberos de Paine, además d</span><span style=\"color: rgb(0, 0, 0);font-size: 14px\">urante esta noche y madrugada del 06 de diciembre, CONAF   ha dispuesto 2 brigadas nocturnas y 1 camión aljibe.</span></p><p><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">A partir de las 8:00 horas del 06 de diciembre trabajarán   en el lugar: 1 Puesto de mando, 2 técnicos, 4 brigadas, 1 Camión Cisterna y ambulancia   ACHS en forma preventiva</span></p></td></tr></tbody></table><p><span style=\"font-size: 14px;color: rgb(0, 0, 0)\"><br></span></p><p><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">Cabe señalar que al momento no se registran personas lesionadas ni daños a infraestructura.</span></p><p><span style=\"font-size: 14px;color: rgb(0, 0, 0)\"><br></span></p><p><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">En consideración a estos antecedentes y en base a la información técnica proporcionada por CONAF, en coordinación con la Delegación Presidencial Regional de Metropolitana de Santiago, la Dirección Regional de SENAPRED mantiene la Alerta Roja para la comuna de Paine, por incendio forestal, que se encuentra vigente desde el 05 de diciembre de 2026.</span></p>",
+	"tipoAlertaId": "78e12f4b-a976-4f7c-a8cc-cd9aa3838bcd",
+	"variableRiesgoAlertasId": "e0ef25c6-70ce-4442-975d-4cdc4b18be8d"
+}
