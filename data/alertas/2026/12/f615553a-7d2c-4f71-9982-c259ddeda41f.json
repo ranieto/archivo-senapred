@@ -1,0 +1,20 @@
+{
+	"id": "f615553a-7d2c-4f71-9982-c259ddeda41f",
+	"type": "Alerta",
+	"titulo": "Monitoreo Alerta Amarilla para las comunas de Huasco, Freirina y Vallenar por crecida",
+	"fechaHora": "2026-12-07T16:34:56.5656-03:00",
+	"createdAt": "2026-12-07T19:35:50.182Z",
+	"updatedAt": "2026-12-07T19:35:50.182Z",
+	"urlAccess": "se-declara-alerta-amarilla-para-las-comunas-de-huasco-freirina-y-vallenar-por-crecida-2026-11-14-21-37-54",
+	"parentId": "parent",
+	"isPrincipal": true,
+	"isActive": true,
+	"isDeleted": false,
+	"regionesIds": [
+		"210d21f3-aa90-4395-8244-00a0032d6125"
+	],
+	"metaData": "{\"provincias\":\"\",\"codigoAlertaEvento\":\"a\",\"comunas\":\"\",\"regiones\":\"Región de Atacama\",\"nombreVariable\":\"Inundaciones - Anegamientos\",\"nombreImg\":\"inundaciones.png\"}",
+	"contenido": "<p><span style=\"color: rgb(0, 0, 0);font-size: 14px\">De acuerdo con la información proporcionada por la Dirección General de Aguas (DGA) Atacama, indica por medio de sus estaciones fluviométrica, estación “Río Huasco en El Maitén” ubicada aguas arriba permanece en umbral azul, y la estación “Río Huasco en Santa Juana”, ubicada aguas abajo se encuentra en umbral verde, observándose una tendencia al alza.</span></p><p style=\"text-align:justify\"><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">Cabe señalar que, esta condición genera un aumento del caudal circulante hacia los sectores ubicados aguas abajo del embalse, y eventuales crecidas en el cauce del río Huasco en las comunas de Huasco, Freirina y Vallenar</span></p><p style=\"text-align:justify\"><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">Adicionalmente, se reporta un socavón en el camino interior del sector de Imperial Bajo de la comuna de Vallenar, producto del caudal del río Huasco, manteniendo el transito con precaución, existiendo una vía habilitada para el desplazamiento.</span></p><p style=\"text-align:justify\"><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">En consideración a estos antecedentes y la Dirección Regional del SENAPRED <strong>mantiene la Alerta Amarilla por crecida para las comunas de Huasco, Freirina y Vallenar, </strong>que se encuentra vigente a desde el 14 de noviembre y hasta que las condiciones del evento así lo ameriten.</span></p><p style=\"text-align:justify\"><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">Con esta alerta se mantendrán alistados escalonadamente los recursos necesarios para intervenir de acuerdo con la evolución del evento, con el objeto de minimizar los efectos negativos en las personas, sus bienes y el medio ambiente.</span></p><p style=\"text-align:justify\"><span style=\"color: rgb(0, 0, 0);font-size: 14px\">Producto de este evento, se mantienen desplegados los distintos equipos municipales en terreno, para evaluar oportunamente las necesidades locales en cada comuna. Manteniendo el monitoreo de los sectores vulnerables y condiciones asociadas.</span></p>",
+	"tipoAlertaId": "00c5c83a-4e44-4f7e-b589-bdb0b0ddde88",
+	"variableRiesgoAlertasId": "997a6e42-4420-4e43-8dc5-ca7e4adc9257"
+}
