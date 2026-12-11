@@ -1,0 +1,20 @@
+{
+	"id": "5ff5c2fe-dfa6-4db8-8f58-f244cd443635",
+	"type": "Alerta",
+	"titulo": "Se cancela Alerta Roja para la comuna de Putaendo por desborde",
+	"fechaHora": "2026-12-10T22:47:57.5757-03:00",
+	"createdAt": "2026-12-11T01:48:47.695Z",
+	"updatedAt": "2026-12-11T01:49:39.954Z",
+	"urlAccess": "se-declara-alerta-roja-para-la-comuna-de-putaendo-por-desborde-2026-11-30-01-34-12",
+	"parentId": "parent",
+	"isPrincipal": true,
+	"isActive": false,
+	"isDeleted": false,
+	"regionesIds": [
+		"3cf5f041-d4d2-498f-89b9-47162ff73d87"
+	],
+	"metaData": "{\"provincias\":\"\",\"codigoAlertaEvento\":\"r\",\"comunas\":\"\",\"regiones\":\"Región de Valparaíso\",\"nombreVariable\":\"Inundaciones - Anegamientos\",\"nombreImg\":\"inundaciones.png\"}",
+	"contenido": "<p><span style=\"color: rgb(0, 0, 0);font-size: 14px\">De acuerdo con la información proporcionada por la Dirección General de Aguas (DGA), la estación hidrométrica de monitoreo mantiene el siguiente registro de caudal en la Región de Valparaíso:</span></p><p><span style=\"font-size: 14px;color: rgb(0, 0, 0)\"><br></span></p><div><table><tbody><tr><td><p style=\"text-align:center\"><span style=\"font-size: 14px;color: rgb(0, 0, 0)\"><strong>Estación hidrométrica</strong></span></p></td><td><p style=\"text-align:center\"><span style=\"font-size: 14px;color: rgb(0, 0, 0)\"><strong>Umbral</strong></span></p></td></tr><tr><td><p style=\"text-align:center\"><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">Río   Putaendo en Resguardo Los Patos</span></p></td><td><p style=\"text-align:center\"><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">Amarillo</span></p></td></tr></tbody></table></div><p style=\"text-align: justify\"><span style=\"font-size: 14px;color: rgb(0, 0, 0)\"><br></span></p><p style=\"text-align:justify\"><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">Complementariamente, los antecedentes obtenidos mediante el monitoreo en el sector de Los Patos evidencian una tendencia hidrológica descendente en los caudales del Río Putaendo, sin que se observen condiciones fluviométricas que justifiquen mantener el actual nivel de alertamiento.</span></p><p style=\"text-align:justify\"><span style=\"color: rgb(0, 0, 0);font-size: 14px\">En consideración a estos antecedentes, la Dirección Regional del SENAPRED Valparaíso <strong>cancela la Alerta Roja para la comuna de Putaendo por desborde</strong>,que se mantuvo vigente desde el 30 de noviembre del 2026.</span></p>",
+	"tipoAlertaId": "78e12f4b-a976-4f7c-a8cc-cd9aa3838bcd",
+	"variableRiesgoAlertasId": "4c35ba62-efcc-42fe-b240-dcb7d3d68b73"
+}

@@ -1,0 +1,20 @@
+{
+	"id": "960321db-6764-41b1-8d80-3aa448052102",
+	"type": "Alerta",
+	"titulo": "Se cancela Alerta Amarilla para las comunas de San Felipe y Panquehue por crecida",
+	"fechaHora": "2026-12-10T22:46:13.1313-03:00",
+	"createdAt": "2026-12-11T01:47:10.602Z",
+	"updatedAt": "2026-12-11T01:49:41.289Z",
+	"urlAccess": "se-declara-alerta-amarilla-para-las-comunas-de-los-andes-y-san-esteban-por-crecida-2026-11-29-00-20-25",
+	"parentId": "parent",
+	"isPrincipal": true,
+	"isActive": false,
+	"isDeleted": false,
+	"regionesIds": [
+		"3cf5f041-d4d2-498f-89b9-47162ff73d87"
+	],
+	"metaData": "{\"provincias\":\"\",\"codigoAlertaEvento\":\"a\",\"comunas\":\"\",\"regiones\":\"Región de Valparaíso\",\"nombreVariable\":\"Inundaciones - Anegamientos\",\"nombreImg\":\"inundaciones.png\"}",
+	"contenido": "<p><span style=\"color: rgb(0, 0, 0);font-size: 14px\">De acuerdo con los antecedentes proporcionados por la Dirección General de Aguas (DGA), durante los últimos días se ha observado una disminución generalizada de los caudales en la cuenca del Río Aconcagua, evidenciada en las estaciones hidrométricas del Río Aconcagua en Chacabuquito, Río Aconcagua en San Felipe 2 y Río Aconcagua en Puente Colmo, las cuales se encuentra en umbral verdes o azul, sin evidenciar incrementos significativos durante las últimas horas.</span></p><p style=\"text-align:justify\"><span style=\"color: rgb(0, 0, 0);font-size: 14px\">En consideración a lo anterior, la Dirección Regional de SENAPRED Valparaíso <strong>cancela la Alerta Amarilla por crecida para las comunas de San Felipe y Panquehue</strong>, que se mantuvo vigente desde el 28 de noviembre de 2026.</span></p>",
+	"tipoAlertaId": "00c5c83a-4e44-4f7e-b589-bdb0b0ddde88",
+	"variableRiesgoAlertasId": "997a6e42-4420-4e43-8dc5-ca7e4adc9257"
+}
