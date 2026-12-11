@@ -1,0 +1,20 @@
+{
+	"id": "4b2fd3ea-baf2-4f45-889a-09f69a42a237",
+	"type": "Alerta",
+	"titulo": "Se modifica cobertura de Alerta Temprana Preventiva para las comunas de Concón, Quintero, Limache, Quillota, Los Andes, San Esteban, Llay-Llay, Catemu, Santa María, San Felipe, Putaendo y Panquehue por crecida",
+	"fechaHora": "2026-12-10T23:07:13.1313-03:00",
+	"createdAt": "2026-12-11T02:09:04.899Z",
+	"updatedAt": "2026-12-11T02:09:04.899Z",
+	"urlAccess": "se-declara-alerta-temprana-preventiva-para-la-provincia-de-san-felipe-y-las-comunas-de-los-andes-san-esteban-quillota-limache-concon-y-quintero-por-crecida-2026-11-28-22-20-23",
+	"parentId": "parent",
+	"isPrincipal": true,
+	"isActive": true,
+	"isDeleted": false,
+	"regionesIds": [
+		"3cf5f041-d4d2-498f-89b9-47162ff73d87"
+	],
+	"metaData": "{\"provincias\":\"\",\"codigoAlertaEvento\":\"v\",\"comunas\":\"\",\"regiones\":\"Región de Valparaíso\",\"nombreVariable\":\"Inundaciones - Anegamientos\",\"nombreImg\":\"inundaciones.png\"}",
+	"contenido": "<p><span style=\"color: black\">De acuerdo con los antecedentes proporcionados por la Dirección General de Aguas (DGA), se ha observado una evolución favorable de las estaciones de monitoreo de la cuenca del Río Aconcagua, presentando una estabilización y disminución en sus niveles y caudales. En particular, se presentan los siguientes registros en las estaciones de monitoreo:</span></p><p><span style=\"color: black\"><br></span></p><div><table><tbody><tr><td><p style=\"text-align:center\"><strong><span style=\"color:black\">Estación</span></strong></p></td><td><p style=\"text-align:center\"><strong><span style=\"color:black\">Nivel</span></strong></p></td><td><p style=\"text-align:center\"><strong><span style=\"color:black\">Caudal</span></strong></p></td></tr><tr><td><p style=\"text-align:center\"><span style=\"color:black\">Río Aconcagua en Chacabuquito</span></p></td><td><p style=\"text-align:center\">2,09 m</p></td><td><p style=\"text-align:center\">127,91 m<sup>3</sup>/s</p></td></tr><tr><td><p style=\"text-align:center\"><span style=\"color:black\">Río Putaendo en Resguardo Los   Patos</span></p></td><td><p style=\"text-align:center\">0,96 m</p></td><td><p style=\"text-align:center\">40,69 m<sup>3</sup>/s</p></td></tr><tr><td><p style=\"text-align:center\"><span style=\"color:black\">Río Aconcagua en San Felipe 2</span></p></td><td><p style=\"text-align:center\">1,95 m</p></td><td><p style=\"text-align:center\">79,33 m<sup>3</sup>/s</p></td></tr></tbody></table></div><p style=\"text-align:justify\"><br></p><p style=\"text-align:justify\"><span style=\"color:black\">En consideración a estos antecedentes, la Dirección Regional del SENAPRED Valparaíso <strong>modifica la cobertura de la Alerta Temprana Preventiva por crecida para las comunas de Concón, Quintero, Limache, Quillota, Los Andes, San Esteban, Llay-Llay, Catemu, Santa María, San Felipe, Putaendo y Panquehue</strong>, la cual se mantiene vigente desde el 28 de noviembre y hasta que las condiciones así lo ameriten.</span></p><p style=\"text-align:justify\"><span style=\"color:black\">Con la modificación de esta alerta, la comunidad debe mantenerse atenta a su entorno, revisar la seguridad de sus viviendas y el plan familia preparada, e informarse por canales oficiales evitando conductas de riesgo. De forma paralela, el SINAPRED intensifica el monitoreo territorial y el alistamiento de sus enlaces técnicos para actuar oportunamente ante cualquier intensificación del evento.</span></p>",
+	"tipoAlertaId": "a2c18198-064d-47eb-8cfb-87dc64a974c0",
+	"variableRiesgoAlertasId": "40065066-c9d0-4383-99f1-20d8bb36fccf"
+}
