@@ -1,0 +1,20 @@
+{
+	"id": "9b8b89c1-e48d-4471-8a95-0be3be75d348",
+	"type": "Alerta",
+	"titulo": " Se cancela Alerta Temprana Preventiva para la Región del Biobío por evento meteorológico",
+	"fechaHora": "2026-12-14T08:55:00.000-03:00",
+	"createdAt": "2026-12-14T11:57:23.577Z",
+	"updatedAt": "2026-12-14T11:57:34.372Z",
+	"urlAccess": "se-declara-alerta-temprana-preventiva-para-la-region-del-biobio-por-evento-meteorologico-2026-12-09-14-43-09",
+	"parentId": "parent",
+	"isPrincipal": true,
+	"isActive": false,
+	"isDeleted": false,
+	"regionesIds": [
+		"b979c493-82fd-4a50-9300-6de753b87b7b"
+	],
+	"metaData": "{\"provincias\":\"\",\"codigoAlertaEvento\":\"v\",\"comunas\":\"\",\"regiones\":\"Región del Biobío\",\"nombreVariable\":\"Otros\",\"nombreImg\":\"otros.png\"}",
+	"contenido": "<p style=\"text-align:justify\"><span style=\"font-size:15px;color:black\">De acuerdo con la <strong>información proporcionada por la Dirección Meteorológica de Chile (DMC),</strong> debido al debilitamiento de las condiciones que lo originaron, han sido cancelados los siguientes alertamientos meteorológicos para la Región del Biobío:</span></p><p style=\"text-align: justify\"><span style=\"font-size:15px;color:black\"><br></span></p><div><table><tbody><tr><td><p style=\"text-align:center\"><strong><span style=\"color:black\">Alertamiento</span></strong></p></td><td><p style=\"text-align:center\"><strong><span style=\"color:black\">Pronóstico</span></strong></p></td></tr><tr><td><p style=\"text-align:center\">Alerta AA208-1</p></td><td><p style=\"text-align:justify\">Viento   moderado a fuerte en zonas de litoral y cordillera de la costa de la región.</p></td></tr><tr><td><p style=\"text-align:center\">Aviso A674-1</p></td><td><p style=\"text-align:justify\">Viento   normal a moderado en zonas de valle, precordillera y cordillera de la región.</p></td></tr><tr><td><p style=\"text-align:center\">Aviso A675</p></td><td><p style=\"text-align:justify\">Probables   tormentas eléctricas con probabilidad de granizos y fuertes rachas de vientos   locales en zonas de litoral, cordillera de la costa, valle, precordillera y   cordillera de la región.</p></td></tr><tr><td><p style=\"text-align:center\">Aviso A676-1</p></td><td><p style=\"text-align:justify\">Precipitaciones   normales a moderadas en zonas de precordillera de la región.</p></td></tr><tr><td><p style=\"text-align:center\">Aviso A680</p></td><td><p style=\"text-align:justify\">Probable   desarrollo de nubes convectivas con características tornádicas en zonas de   cordillera de la costa y valle</p></td></tr></tbody></table></div><p style=\"text-align:justify\"><br></p><p style=\"text-align:justify\"><span style=\"font-size:15px;color:black\">En consideración a estos antecedentes, la Dirección Regional del SENAPRED Biobío <strong>cancela la Alerta Temprana Preventiva regional por evento meteorológico</strong>, que se mantuvo vigente desde el 09 de diciembre.</span></p>",
+	"tipoAlertaId": "a2c18198-064d-47eb-8cfb-87dc64a974c0",
+	"variableRiesgoAlertasId": "07c971d4-5263-4093-a326-9a18e4399518"
+}
