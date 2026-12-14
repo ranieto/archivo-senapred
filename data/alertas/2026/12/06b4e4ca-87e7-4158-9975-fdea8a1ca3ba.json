@@ -1,0 +1,20 @@
+{
+	"id": "06b4e4ca-87e7-4158-9975-fdea8a1ca3ba",
+	"type": "Alerta",
+	"titulo": " Se cancela Alerta Temprana Preventiva para la región del Maule por evento meteorológico",
+	"fechaHora": "2026-12-14T11:15:00.000-03:00",
+	"createdAt": "2026-12-14T14:23:56.778Z",
+	"updatedAt": "2026-12-14T14:24:13.652Z",
+	"urlAccess": "se-declara-alerta-temprana-preventiva-para-la-region-del-maule-por-evento-meteorologico-2026-12-09-14-05-43",
+	"parentId": "parent",
+	"isPrincipal": true,
+	"isActive": false,
+	"isDeleted": false,
+	"regionesIds": [
+		"cf05c71a-11f7-4890-81f4-a1c3607e0301"
+	],
+	"metaData": "{\"provincias\":\"\",\"codigoAlertaEvento\":\"v\",\"comunas\":\"\",\"regiones\":\"Región del Maule\",\"nombreVariable\":\"Otros\",\"nombreImg\":\"otros.png\"}",
+	"contenido": "<p style=\"text-align:justify\"><span style=\"font-size:15px;color:black\">De acuerdo con la <strong>información proporcionada por la Dirección Meteorológica de Chile (DMC),</strong> debido al debilitamiento de las condiciones que los originaron, han sido cancelados los siguientes alertamientos meteorológicos para la Región del Maule:</span></p><p style=\"text-align: justify\"><span style=\"font-size:15px;color:black\"><br></span></p><table><tbody><tr><td><p style=\"text-align:center\"><strong><span style=\"color:black\">Alertamiento</span></strong></p></td><td><p style=\"text-align:center\"><strong><span style=\"color:black\">Pronóstico</span></strong></p></td></tr><tr><td><p style=\"text-align:center\">Alerta AA208-1</p></td><td><p style=\"text-align:justify\">Viento   moderado a fuerte en zonas de valle y cordillera de la región.</p></td></tr><tr><td><p style=\"text-align:center\">Aviso A674-2</p></td><td><p style=\"text-align:justify\">Viento   normal a moderado en zonas de litoral, cordillera de la costa, valle,   precordillera y cordillera de la región.</p></td></tr><tr><td><p style=\"text-align:center\">Aviso A675-2</p></td><td><p style=\"text-align:justify\"><span style=\"font-size:15px\">Probables   tormentas eléctricas con probabilidad de granizos y fuertes rachas de vientos   locales en zonas de litoral, cordillera de la costa, valle, precordillera y   cordillera de la región.</span></p></td></tr><tr><td><p style=\"text-align:center\">Aviso A676-1</p></td><td><p style=\"text-align:justify\"><span style=\"font-size:15px\">Precipitaciones   normales a moderadas en zonas de valle y precordillera de la región.</span></p></td></tr></tbody></table><p style=\"text-align:justify\"><br></p><p style=\"text-align:justify\"><span style=\"font-size:15px;color:black\">En consideración a estos antecedentes, la Dirección Regional del SENAPRED Maule <strong>cancela la Alerta Temprana Preventiva regional por evento meteorológico</strong>, que se mantuvo vigente desde el 09 de diciembre. </span></p>",
+	"tipoAlertaId": "a2c18198-064d-47eb-8cfb-87dc64a974c0",
+	"variableRiesgoAlertasId": "07c971d4-5263-4093-a326-9a18e4399518"
+}
