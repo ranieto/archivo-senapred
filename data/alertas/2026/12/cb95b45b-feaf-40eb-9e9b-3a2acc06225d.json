@@ -1,0 +1,20 @@
+{
+	"id": "cb95b45b-feaf-40eb-9e9b-3a2acc06225d",
+	"type": "Alerta",
+	"titulo": "Monitoreo Alerta Roja para la Región de Antofagasta por calor extremo",
+	"fechaHora": "2026-12-19T14:34:00.000-03:00",
+	"createdAt": "2026-12-19T17:45:41.891Z",
+	"updatedAt": "2026-12-19T17:45:41.891Z",
+	"urlAccess": "se-declara-alerta-amarilla-para-las-comunas-de-antofagasta-sierra-gorda-y-maria-elena-por-calor-intenso-2026-12-12-18-10-49",
+	"parentId": "parent",
+	"isPrincipal": true,
+	"isActive": true,
+	"isDeleted": false,
+	"regionesIds": [
+		"97acf2d2-c2fa-4137-a81c-f475c3fa6b25"
+	],
+	"metaData": "{\"provincias\":\"\",\"codigoAlertaEvento\":\"r\",\"comunas\":\"\",\"regiones\":\"Región de Antofagasta\",\"nombreVariable\":\"Ola Calor - Altas temperaturas\",\"nombreImg\":\"olacalor.png\"}",
+	"contenido": "<p><span style=\"color: black\">De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de Antofagasta:</span></p><table><tbody><tr><td><p style=\"text-align:center\"><strong><span style=\"color:black\">Alertamiento</span></strong></p></td><td><p style=\"text-align:center\"><strong><span style=\"color:black\">Pronóstico</span></strong></p></td><td><p style=\"text-align:center\"><strong><span style=\"color:black\">Inicio</span></strong></p></td><td><p style=\"text-align:center\"><strong><span style=\"color:black\">Fin</span></strong></p></td><td><p style=\"text-align:center\"><strong><span style=\"color:black\">Enlace</span></strong></p></td></tr><tr><td><p style=\"text-align:center\"><span style=\"color:black\">Aviso A684-8</span></p></td><td><p style=\"text-align:justify\"><span style=\"color:black\">Evento de   altas temperaturas en zonas de litoral, pampa, precordillera occidental y   precordillera salar (entre 27 y 36°C).</span></p></td><td><p style=\"text-align:center\"><span style=\"color:black\">19-12</span></p></td><td><p style=\"text-align:center\"><span style=\"color:black\">22-12</span></p></td><td><p style=\"text-align:center\"><span style=\"color:black\"><a href=\"https://nam10.safelinks.protection.outlook.com/?url=https%3A%2F%2Farchivos.meteochile.gob.cl%2Fportaldmc%2FAAA%2Fdoc%2Fevento_A684-8_2026.php&amp;data=05%7C02%7Cperiodistadeturno%40senapred.gob.cl%7C36ff94058a564e45275808df5df63600%7Cc4c70e6abf1c4c55986259a5f3ac8257%7C0%7C0%7C639332984210886804%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=W5w43c5lClQtAdhmUjDXxtKmjJwSy1ZUvNaVkzrKC3s%3D&amp;reserved=0\">Abrir aquí</a></span></p></td></tr></tbody></table><p style=\"text-align:justify\"><span style=\"color:black\">En consideración a estos antecedentes, la Dirección Regional del SENAPRED Antofagasta <strong>mantiene la Alerta Roja Regional por calor extremo</strong>, la cual se encuentra vigente desde el 17 de diciembre y hasta que las condiciones así lo ameriten. </span></p><p style=\"text-align:justify\"><span style=\"color:black\">Ante la declaración de esta alerta roja por calor extremo, se debe tener presente que las temperaturas son críticas e implican un riesgo alto para la salud e integridad de las personas, la comunidad debe extremar al máximo el autocuidado, evitar toda exposición directa al sol y actividades al aire libre, manteniendo una hidratación permanente, prestando especial atención al resguardo de grupos vulnerables como niños, adultos mayores y enfermos crónicos. Asimismo, el SINAPRED, a partir de esta declaración de alerta, refuerza el despliegue de capacidades y las coordinaciones territoriales para atender oportunamente privilegiando el resguardo de la vida de las personas.</span></p>",
+	"tipoAlertaId": "78e12f4b-a976-4f7c-a8cc-cd9aa3838bcd",
+	"variableRiesgoAlertasId": "26a20a89-dd09-4529-a899-dbd5c0986291"
+}
