@@ -1,0 +1,20 @@
+{
+	"id": "95c254a6-26fa-4f74-bf29-6c03e1039ca0",
+	"type": "Alerta",
+	"titulo": " Monitoreo Alerta Amarilla para la comuna de Tierra Amarilla por crecida",
+	"fechaHora": "2026-12-21T16:31:00.000-03:00",
+	"createdAt": "2026-12-21T19:42:35.729Z",
+	"updatedAt": "2026-12-21T19:42:35.729Z",
+	"urlAccess": "se-declara-alerta-amarilla-para-la-comuna-de-tierra-amarilla-por-crecida-2026-11-15-20-54-08",
+	"parentId": "parent",
+	"isPrincipal": true,
+	"isActive": true,
+	"isDeleted": false,
+	"regionesIds": [
+		"210d21f3-aa90-4395-8244-00a0032d6125"
+	],
+	"metaData": "{\"provincias\":\"\",\"codigoAlertaEvento\":\"a\",\"comunas\":\"\",\"regiones\":\"Región de Atacama\",\"nombreVariable\":\"Inundaciones - Anegamientos\",\"nombreImg\":\"inundaciones.png\"}",
+	"contenido": "<p style=\"text-align:justify\"><span style=\"font-size: 15px;color: rgb(0, 0, 0)\">De acuerdo con la <strong>información proporcionada por la Dirección General de Aguas (DGA),</strong> se informa sobre el incremento de los caudales del río Pastillo, en la comuna de Tierra Amarilla, alcanzando los 18 m³/s, manteniéndose en umbral azul. Esta condición se encuentra asociada al proceso de deshielo producto de las altas temperaturas registradas en sectores precordilleranos y cordilleranos. Asimismo, el embalse Lautaro presenta un volumen almacenado equivalente al 69,06 % de su capacidad, con un caudal de ingreso de 8.546 l/s y una descarga de 8.010 l/s hacia el río Copiapó.</span></p><p style=\"text-align: justify\"><span style=\"font-size: 15px;color: rgb(0, 0, 0)\"><br></span></p><p style=\"text-align:justify\"></p><p style=\"text-align:justify\"><span style=\"font-size: 15px;color: rgb(0, 0, 0)\">Adicionalmente según el pronóstico de temperaturas extremas emitidas por la Dirección Meteorológica de Chile (DMC) de hasta 37 °C, se podría intensificar el deshielo y generar nuevos incrementos de caudal.</span></p><p style=\"text-align: justify\"><span style=\"font-size: 15px;color: rgb(0, 0, 0)\"><br></span></p><p style=\"text-align:justify\"><span style=\"font-size: 15px;color: rgb(0, 0, 0)\">En consideración a estos antecedentes, la Dirección Regional del SENAPRED Atacama <strong>mantiene la Alerta Amarilla por crecida para la comuna de Tierra Amarilla, </strong>que se encuentra vigente desde el 03 de diciembre y hasta que las condiciones del evento así lo ameriten.</span></p><p style=\"text-align: justify\"><span style=\"font-size: 15px;color: rgb(0, 0, 0)\"><br></span></p><p style=\"text-align:justify\"><span style=\"font-size: 15px;color: rgb(0, 0, 0)\">Con el monitoreo de esta Alerta Amarilla que puede implicar un riesgo e impacto de moderado a alto para la población, sus bienes y modos de vida; la comunidad debe extremar las medidas de autocuidado, evitar conductas de riesgo, alistar su kit de emergencia y mantenerse atenta a las instrucciones de las autoridades ante posibles procesos de evacuación.</span></p><p style=\"text-align: justify\"><span style=\"font-size: 15px;color: rgb(0, 0, 0)\"><br></span></p><p style=\"text-align:justify\"></p><p style=\"text-align:justify\"><span style=\"font-size: 15px;color: rgb(0, 0, 0)\">Paralelamente, el SINAPRED reforzará el monitoreo de forma continua, activando el alistamiento y despliegue de respuesta de sus capacidades de manera escalonada y conforme la evolución del evento, para ir en resguardo de las personas y medioambiente.</span></p><p style=\"text-align: justify\"><span style=\"font-size: 15px;color: rgb(0, 0, 0)\"><br></span></p><p style=\"text-align:justify\"><span style=\"font-size: 15px;color: rgb(0, 0, 0)\">Se mantiene desplegado el equipo municipal en terreno para evaluar la necesidad de trabajos en los sectores de la comuna. Además, permanece el monitoreo permanente de los sectores vulnerables y de las condiciones asociadas al evento.</span></p>",
+	"tipoAlertaId": "00c5c83a-4e44-4f7e-b589-bdb0b0ddde88",
+	"variableRiesgoAlertasId": "997a6e42-4420-4e43-8dc5-ca7e4adc9257"
+}
