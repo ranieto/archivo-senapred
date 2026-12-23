@@ -1,0 +1,20 @@
+{
+	"id": "fb5a9050-ccd5-4713-b91b-6e15499d6d17",
+	"type": "Alerta",
+	"titulo": "Se cancela Alerta Temprana Preventiva para la Región de Coquimbo por amenaza de incendios forestales",
+	"fechaHora": "2026-12-23T19:45:05.055-03:00",
+	"createdAt": "2026-12-23T22:47:06.912Z",
+	"updatedAt": "2026-12-23T22:47:55.491Z",
+	"urlAccess": "se-declara-alerta-temprana-preventiva-para-la-region-de-coquimbo-por-amenaza-de-incendios-forestales-2026-12-16-16-21-18",
+	"parentId": "parent",
+	"isPrincipal": true,
+	"isActive": false,
+	"isDeleted": false,
+	"regionesIds": [
+		"21789f49-27ab-4898-ae56-c7ababab7965"
+	],
+	"metaData": "{\"provincias\":\"\",\"codigoAlertaEvento\":\"v\",\"comunas\":\"\",\"regiones\":\"Región de Coquimbo\",\"nombreVariable\":\"Incendio Forestal\",\"nombreImg\":\"incendioforestal.png\"}",
+	"contenido": "<p><span style=\"color: rgb(0, 0, 0);font-size: 14px\">Tras los análisis realizados por CONAF se informa del termino de las condiciones que originaron esta alerta, reduciendo el riesgo de ignición y propagación de incendios forestales.</span></p><p><span style=\"color: rgb(0, 0, 0);font-size: 14px\">En consideración a estos antecedentes y en base a la información técnica proporcionada por CONAF, la Dirección Regional de SENAPRED <strong>cancela la Alerta Temprana Preventiva para la Región de Coquimbo por amenaza de incendios forestales</strong>, que se mantuvo vigente desde el 16 de diciembre de 2026.</span><br></p>",
+	"tipoAlertaId": "a2c18198-064d-47eb-8cfb-87dc64a974c0",
+	"variableRiesgoAlertasId": "4bc9500f-5555-4d6a-8ce2-3eaa7382b22a"
+}
