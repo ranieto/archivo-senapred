@@ -1,0 +1,20 @@
+{
+	"id": "e9163705-f485-4dc8-b65a-e790a2a74d7a",
+	"type": "Alerta",
+	"titulo": "Monitoreo Alerta Amarilla para la comuna de Tocopilla por precipitaciones",
+	"fechaHora": "2026-12-25T08:30:00.000-03:00",
+	"createdAt": "2026-12-25T11:42:38.329Z",
+	"updatedAt": "2026-12-25T11:42:38.329Z",
+	"urlAccess": "se-declara-alerta-temprana-preventiva-para-la-comuna-de-tocopilla-por-precipitaciones-2026-12-25-04-03-02",
+	"parentId": "parent",
+	"isPrincipal": true,
+	"isActive": true,
+	"isDeleted": false,
+	"regionesIds": [
+		"97acf2d2-c2fa-4137-a81c-f475c3fa6b25"
+	],
+	"metaData": "{\"provincias\":\"\",\"codigoAlertaEvento\":\"a\",\"comunas\":\"\",\"regiones\":\"Región de Antofagasta\",\"nombreVariable\":\"Precipitaciones - Sistema frontal\",\"nombreImg\":\"precipitacionessistemafrontal.png\"}",
+	"contenido": "<p><span style=\"color: black\">De acuerdo con la información proporcionada por la Dirección Regional de SENAPRED Antofagasta, se indica que producto de la activación de la quebrada El Limón, durante la madrugada de hoy fueron evacuadas aproximadamente 250 personas de los sectores Pacífico Norte y Tres Marías, las que se trasladaron a viviendas de amigos y familiares, por lo que el Polideportivo habilitado como punto de resguardo se encuentra sin personas.</span></p><p style=\"text-align:justify\"><span style=\"color:black\">Asimismo, se mantiene interrumpido el tránsito vehicular en el kilómetro 190 de la Ruta 1 producto de desprendimiento de material sobre las vías. </span></p><p style=\"text-align:justify\"><span style=\"color:black\">En consideración a estos antecedentes, la Dirección Regional del SENAPRED Antofagasta <strong>mantiene la Alerta Amarilla por precipitaciones para la comuna de Tocopilla</strong>, que se encuentra vigente desde hoy 25 de diciembre y hasta que las condiciones así lo ameriten.</span></p><p style=\"text-align:justify\"><span style=\"color:black\">A partir de esta Alerta Amarilla que puede implicar un riesgo e impacto de moderado a alto para la población, sus bienes y modos de vida; la comunidad debe extremar las medidas de autocuidado, evitar conductas de riesgo, alistar su kit de emergencia y mantenerse atenta a las instrucciones de las autoridades ante posibles procesos de evacuación. Paralelamente, el SINAPRED reforzará el monitoreo de forma continua, activando el alistamiento y despliegue de respuesta de sus capacidades de manera escalonada y conforme la evolución del evento, para ir en resguardo de las personas y medioambiente.</span></p><p style=\"text-align:justify\"><span style=\"color: black\">A fin de establecer cursos de acción oportunos ante este evento, se realizó un COGRID comunal en Tocopilla.</span></p><p style=\"text-align:justify\"><span style=\"color:black\">Se mantiene el despliegue de equipos de la Delegación Presidencial Provincial, personal municipal, Bomberos, Carabineros, Armada y Policía de Investigaciones.</span></p>",
+	"tipoAlertaId": "00c5c83a-4e44-4f7e-b589-bdb0b0ddde88",
+	"variableRiesgoAlertasId": "454bb296-af19-4fe3-ac64-6705ab2534c5"
+}
