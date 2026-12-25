@@ -1,0 +1,20 @@
+{
+	"id": "52519935-e7ec-4c4a-bea6-4def3caada96",
+	"type": "Alerta",
+	"titulo": " Se declara Alerta Amarilla para la comuna de Tocopilla por precipitaciones",
+	"fechaHora": "2026-12-25T04:39:00.000-03:00",
+	"createdAt": "2026-12-25T07:39:04.235Z",
+	"updatedAt": "2026-12-25T07:39:04.235Z",
+	"urlAccess": "se-declara-alerta-temprana-preventiva-para-la-comuna-de-tocopilla-por-precipitaciones-2026-12-25-04-03-02",
+	"parentId": "parent",
+	"isPrincipal": true,
+	"isActive": true,
+	"isDeleted": false,
+	"regionesIds": [
+		"97acf2d2-c2fa-4137-a81c-f475c3fa6b25"
+	],
+	"metaData": "{\"provincias\":\"\",\"codigoAlertaEvento\":\"a\",\"comunas\":\"\",\"regiones\":\"Región de Antofagasta\",\"nombreVariable\":\"Precipitaciones - Sistema frontal\",\"nombreImg\":\"precipitacionessistemafrontal.png\"}",
+	"contenido": "<p style=\"text-align:justify\"><span style=\"font-size: 15px;color: rgb(0, 0, 0)\">De acuerdo con la información proporcionada por la Dirección Regional de SENAPRED Antofagasta, se mantiene el registro de precipitaciones en la comuna de Tocopilla, principalmente en el sector norte, donde se reporta la activación de la quebrada El Limón en el sector Tres Marías y Pacífico Norte, además del envío de un mensaje SAE para la evacuación de dichos sectores.</span></p><p style=\"text-align: justify\"><span style=\"font-size: 15px;color: rgb(0, 0, 0)\"><br></span></p><p style=\"text-align:justify\"><span style=\"font-size: 15px;color: rgb(0, 0, 0)\">Al momento, personal de emergencias se encuentra en terreno a fin de observar la evolución de este evento, donde se determinó la convocatoria de un COGRID comunal, con la activación de todos los organismos del SINAPRED.</span></p><p style=\"text-align: justify\"><span style=\"font-size: 15px;color: rgb(0, 0, 0)\"><br></span></p><p style=\"text-align:justify\"><span style=\"font-size: 15px;color: rgb(0, 0, 0)\">En consideración a estos antecedentes, la Dirección Regional del SENAPRED Antofagasta <strong>cancela la Alerta Temprana Preventiva </strong>que se mantuvo vigente desde hoy y <strong>declara Alerta Amarilla por precipitaciones para la comuna de Tocopilla</strong>, vigente desde hoy 25 de diciembre y hasta que las condiciones así lo ameriten.</span></p><p style=\"text-align:justify\"></p><p style=\"text-align: justify\"><br></p><p style=\"text-align:justify\"></p><p style=\"text-align:justify\"><span style=\"font-size:15px;color:black\">A partir de la declaración de la Alerta Amarilla que puede implicar un riesgo e impacto de moderado a alto para la población, sus bienes y modos de vida; la comunidad debe extremar las medidas de autocuidado, evitar conductas de riesgo, alistar su kit de emergencia y mantenerse atenta a las instrucciones de las autoridades ante posibles procesos de evacuación. Paralelamente, el SINAPRED reforzará el monitoreo de forma continua, activando el alistamiento y despliegue de respuesta de sus capacidades de manera escalonada y conforme la evolución del evento, para ir en resguardo de las personas y medioambiente.</span></p>",
+	"tipoAlertaId": "00c5c83a-4e44-4f7e-b589-bdb0b0ddde88",
+	"variableRiesgoAlertasId": "454bb296-af19-4fe3-ac64-6705ab2534c5"
+}
