@@ -1,0 +1,20 @@
+{
+	"id": "0ec319fb-6cf9-4219-b8b1-bb29bf8c21bb",
+	"type": "Alerta",
+	"titulo": "Monitoreo Alerta Temprana Preventiva para la región del Biobío por evento meteorológico",
+	"fechaHora": "2026-12-25T18:38:04.044-03:00",
+	"createdAt": "2026-12-25T21:39:50.144Z",
+	"updatedAt": "2026-12-25T21:39:50.144Z",
+	"urlAccess": "se-declara-alerta-temprana-preventiva-para-la-region-del-biobio-por-evento-meteorologico-2026-12-21-14-11-18",
+	"parentId": "parent",
+	"isPrincipal": true,
+	"isActive": true,
+	"isDeleted": false,
+	"regionesIds": [
+		"b979c493-82fd-4a50-9300-6de753b87b7b"
+	],
+	"metaData": "{\"provincias\":\"\",\"codigoAlertaEvento\":\"v\",\"comunas\":\"\",\"regiones\":\"Región del Biobío\",\"nombreVariable\":\"Otros\",\"nombreImg\":\"otros.png\"}",
+	"contenido": "<p><span style=\"font-size: 14px;color: rgb(0, 0, 0)\"><strong>De acuerdo con la información proporcionada por la Dirección Regional del SENAPRED Biobío,</strong></span><span style=\"font-size: 18px\"><span style=\"color: rgb(0, 0, 0);font-size: 14px\"> producto del evento meteorológico que se desarrolla en la región, se reportan 50 viviendas con daño menor en el sector Parque Central de la comuna de Hualpén, a raíz de inundaciones en sus antejardines, ingreso de agua a las viviendas y filtraciones en techumbre.</span></span></p><p style=\"text-align:justify\"><br></p><p style=\"text-align:justify\"><span style=\"font-size: 14px;color: rgb(0, 0, 0)\"><span style=\"color: black\">En consideración a estos antecedentes, la Dirección Regional del SENAPRED Biobío&nbsp;</span><strong><span style=\"color: black\">mantiene la Alerta Temprana Preventiva Regional por evento meteorológico</span></strong><span style=\"color: black\">, que se encuentra vigente desde el 21 de diciembre y hasta que las condiciones así lo ameriten.</span></span></p><p style=\"text-align: justify\"><span style=\"color: rgb(0, 0, 0);font-size: 14px\"><br></span></p><p style=\"text-align:justify\"><span style=\"color: rgb(0, 0, 0);font-size: 14px\">Con esta alerta temprana preventiva, se llama a la comunidad a reforzar la prevención frente a esta amenaza, mantener la atención de su entorno, informarse por los canales de comunicación oficiales respecto a la evolución o cambios en las proyecciones de la amenaza y evitar conductas de riesgo. </span></p><p style=\"text-align:justify\"><span style=\"color: rgb(0, 0, 0);font-size: 14px\">De forma complementaria, el SINAPRED refuerza la vigilancia permanente, alistamiento de enlaces y capacidades para resguardar a la población y responder oportunamente ante eventuales emergencias.</span></p>",
+	"tipoAlertaId": "a2c18198-064d-47eb-8cfb-87dc64a974c0",
+	"variableRiesgoAlertasId": "07c971d4-5263-4093-a326-9a18e4399518"
+}
