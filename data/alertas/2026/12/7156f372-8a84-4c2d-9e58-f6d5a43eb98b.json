@@ -1,0 +1,20 @@
+{
+	"id": "7156f372-8a84-4c2d-9e58-f6d5a43eb98b",
+	"type": "Alerta",
+	"titulo": "Se declara Alerta Roja para la comuna de Marchigüe por incendio forestal",
+	"fechaHora": "2026-12-26T14:44:19.1919-03:00",
+	"createdAt": "2026-12-26T17:45:41.092Z",
+	"updatedAt": "2026-12-26T17:45:41.092Z",
+	"urlAccess": "se-declara-alerta-roja-para-la-comuna-de-marchige-por-incendio-forestal-2026-12-26-14-45-20",
+	"parentId": "parent",
+	"isPrincipal": true,
+	"isActive": true,
+	"isDeleted": false,
+	"regionesIds": [
+		"c1c2048a-835d-4178-a887-1b00aba9ed39"
+	],
+	"metaData": "{\"provincias\":\"\",\"codigoAlertaEvento\":\"r\",\"comunas\":\"\",\"regiones\":\"Región del Libertador Gral. Bernardo O'Higgins\",\"nombreVariable\":\"Incendio Forestal\",\"nombreImg\":\"incendioforestal.png\"}",
+	"contenido": "<p><span style=\"font-size: 14px;color: rgb(0, 0, 0)\"><strong>De acuerdo con la información&nbsp;técnica proporcionada por Conaf,</strong></span><span style=\"font-size: 18px\"><span style=\"color: rgb(0, 0, 0);font-size: 14px\"> respecto al incendio forestal en la comuna de Marchigüe se informa el siguiente detalle:</span></span></p><table><tbody><tr><td><p><a name=\"_Hlk182357831\"><strong><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">Nombre   del incendio</span></strong></a></p></td><td><p><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">Cancha   Los Olivos</span></p></td></tr><tr><td><p><strong><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">Superficie</span></strong></p></td><td><p><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">0.01 (ha)</span></p></td></tr><tr><td><p><strong><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">Estado</span></strong></p></td><td><p><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">En   combate</span></p></td></tr><tr><td><p><strong><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">Recursos</span></strong></p></td><td><p><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">Bomberos de <strong><span style=\"color: black\">Marchigüe</span></strong>; 2 brigadas y 1 técnico de Conaf; 1   helicóptero de Conaf, 1 aljibes y 1 skidder de Conaf.</span></p></td></tr><tr><td><p><strong><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">Observaciones</span></strong></p></td><td><p><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">Incendio se encuentra cercano a sectores   poblados.</span></p></td></tr></tbody></table><p><br></p><p><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">En consideración a estos antecedentes y en base a la información técnica proporcionada por CONAF, la Dirección Regional de SENAPRED declara Alerta Roja para la Comuna de <strong><span style=\"color: black\">Marchigüe </span></strong>por incendio forestal, vigente desde hoy y hasta que las condiciones del incendio así lo ameriten.</span></p><p><span style=\"font-size: 14px;color: rgb(0, 0, 0)\"><br></span></p><p><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">Con esta declaración de Alerta Roja, se movilizarán todos los recursos necesarios y disponibles, en apoyo adicional a lo ya desplegado por CONAF, Bomberos y el Sistema Nacional de Prevención y Respuesta ante Desastres (SINAPRED) de esta forma, se actuará para controlar la situación, dada la extensión y severidad del evento.</span></p>",
+	"tipoAlertaId": "78e12f4b-a976-4f7c-a8cc-cd9aa3838bcd",
+	"variableRiesgoAlertasId": "e0ef25c6-70ce-4442-975d-4cdc4b18be8d"
+}
