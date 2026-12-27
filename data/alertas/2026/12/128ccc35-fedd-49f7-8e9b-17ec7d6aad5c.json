@@ -1,0 +1,20 @@
+{
+	"id": "128ccc35-fedd-49f7-8e9b-17ec7d6aad5c",
+	"type": "Alerta",
+	"titulo": "Monitoreo Alerta Amarilla para la comuna de Puerto Montt por interrupción de servicio básico de agua potable",
+	"fechaHora": "2026-12-27T02:02:00.000-03:00",
+	"createdAt": "2026-12-27T05:19:40.281Z",
+	"updatedAt": "2026-12-27T05:19:40.281Z",
+	"urlAccess": "se-declara-alerta-amarilla-para-la-comuna-de-puerto-montt-por-interrupcion-de-servicio-basico-de-agua-potable-2026-12-26-16-14-07",
+	"parentId": "parent",
+	"isPrincipal": true,
+	"isActive": true,
+	"isDeleted": false,
+	"regionesIds": [
+		"8454616e-260e-4b22-8c32-ec6f8ca3f8ef"
+	],
+	"metaData": "{\"provincias\":\"\",\"codigoAlertaEvento\":\"a\",\"comunas\":\"\",\"regiones\":\"Región de los Lagos\",\"nombreVariable\":\"Corte de suministro - Agua\",\"nombreImg\":\"corteagua.png\"}",
+	"contenido": "<p><span style=\"color: rgb(0, 0, 0);font-size: 14px\">De acuerdo con la información proporcionada por la Dirección Regional del SENAPRED Los Lagos, indica que la Dirección de Obras Hidráulicas (DOH), mediante su informe de emergencia “Servicio Sanitario Rural de Senda Sur, Senda Central y Cruce La Vara”, informa que, 6.688 personas correspondientes a 1.672 arranques domiciliarios, se mantienen afectadas por una interrupción en el suministro de agua potable, ocurrido desde el 23 de diciembre del 2026, producto de una falla en el Servicio Sanitario Rural (SSR) La Vara en la comuna de Puerto Montt.</span></p><p style=\"text-align:justify\"><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">Cabe mencionar que, el SSR presenta una emergencia operacional producto de una falla mayor en la bomba de impulsión, de acuerdo con la evaluación técnica en terreno el equipo sufrió daños irreparables requiriendo su reemplazo completo.</span></p><p style=\"text-align:justify\"><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">En consideración a este antecedente, la Dirección Regional del SENAPRED Los Lagos <strong>mantiene la Alerta Amarilla por Interrupción de Servicio Básico de Agua Potable para la comuna de Puerto Montt, </strong>que se encuentra vigente desde el 26 de diciembre y hasta que las condiciones del evento así lo ameriten.</span></p><p style=\"text-align:justify\"><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">El Servicio Sanitario Rural, en coordinación con la Municipalidad de Puerto Montt, habilitó 10 puntos estratégicos de abastecimiento de agua potable, que cuentan con 7 estanques de 500 litros y 10 estanques de 3.000 litros. Estos se abastecen mediante camiones aljibe municipales y otros arrendados por el Servicio Sanitario Rural, en coordinación con la empresa de agua potable SURALIS.</span></p><p style=\"text-align:justify\"><span style=\"font-size: 14px;color: rgb(0, 0, 0)\">Por su parte, SENAPRED entregó a la población 2.112 botellas de agua de 1,6 litros e instaló 3 estanques de 5.000 litros en el sector.</span></p><p style=\"text-align:justify\"><span style=\"color: rgb(0, 0, 0);font-size: 14px\">Trabajan en el lugar el Encargado de Gestión del Riesgo de Desastres de Puerto Montt, la empresa SURALIS y personal del Servicio Sanitario Rural La Vara.</span></p>",
+	"tipoAlertaId": "00c5c83a-4e44-4f7e-b589-bdb0b0ddde88",
+	"variableRiesgoAlertasId": "ce70d6fb-262a-4ad5-92e9-0f5736424d6f"
+}
