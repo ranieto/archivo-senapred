@@ -1,0 +1,20 @@
+{
+	"id": "ef27ddf4-01f9-4e5c-a1c0-b90f87fa7833",
+	"type": "Alerta",
+	"titulo": "Se cancela Alerta Temprana Preventiva para la Provincia de Parinacota y la comuna de Camarones por evento meteorológico ",
+	"fechaHora": "2026-12-30T01:00:00.000-03:00",
+	"createdAt": "2026-12-30T04:04:54.277Z",
+	"updatedAt": "2026-12-30T04:05:38.576Z",
+	"urlAccess": "se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-comuna-de-camarones-por-tormentas-electricas-2026-12-18-16-54-54",
+	"parentId": "parent",
+	"isPrincipal": true,
+	"isActive": false,
+	"isDeleted": false,
+	"regionesIds": [
+		"c5cf4f65-dd68-4054-9e36-b4e061a82d7e"
+	],
+	"metaData": "{\"provincias\":\"Parinacota, Arica\",\"codigoAlertaEvento\":\"v\",\"comunas\":\"Camarones\",\"regiones\":\"Región de Arica y Parinacota\",\"nombreVariable\":\"Otros\",\"nombreImg\":\"otros.png\"}",
+	"contenido": "<p><span style=\"color: black\">De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se han cancelado los siguientes alertamientos meteorológicos para la Región de Arica y Parinacota, debido al debilitamiento de las condiciones meteorológicas que los originaron:</span></p><table><tbody><tr><td><p style=\"text-align:center\"><strong><span style=\"color:black\">Alertamiento</span></strong></p></td><td><p style=\"text-align:center\"><strong><span style=\"color:black\">Pronóstico</span></strong></p></td></tr><tr><td><p style=\"text-align:center\">Aviso   A695-4</p></td><td><p style=\"text-align:justify\">Probables   tormentas eléctricas, preferentemente durante la tarde-noche con   precipitaciones aisladas, en precordillera y cordillera de la región.</p></td></tr><tr><td><p style=\"text-align:center\">Aviso   A712-4</p></td><td><p style=\"text-align:justify\">Precipitaciones   normales a moderadas en sectores de precordillera y cordillera de la región.</p></td></tr></tbody></table><p style=\"text-align:justify\"><span style=\"color:black\">En consideración a estos antecedentes, la Dirección Regional del SENAPRED de Arica y Parinacota <strong>Cancela Alerta Temprana Preventiva por evento meteorológico para la Provincia de Parinacota y la comuna de Camarones</strong>, que se mantuvo vigente desde el 18 de diciembre del 2026.</span></p>",
+	"tipoAlertaId": "a2c18198-064d-47eb-8cfb-87dc64a974c0",
+	"variableRiesgoAlertasId": "07c971d4-5263-4093-a326-9a18e4399518"
+}
